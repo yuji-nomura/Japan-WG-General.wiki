@@ -1,1 +1,3 @@
 Welcome to the Japan-WG-General wiki!
+
+Sample Page.
